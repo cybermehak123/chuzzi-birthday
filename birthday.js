@@ -461,7 +461,7 @@ $('#restartBtn').addEventListener('click', restartPuzzle);
 --------------------------------------------------------- */
 const CAPTIONS = ['A beautiful moment ❤️', 'My favourite memories', 'Little moments, big feelings', 'Forever special', 'My favourite person',
   'A beautiful moment ❤️', 'Little moments, big feelings', 'Forever special', 'My favourite memories', 'My favourite person'];
-const PHOTOS = Array.from({ length: 6 }, (_, i) => `${i + 1}.jpg`);
+const PHOTOS = Array.from({ length: 10 }, (_, i) => `${i + 1}.jpg`);
 const PH_FALLBACK = 'data:image/svg+xml;utf8,' + encodeURIComponent(
   `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400"><rect width="400" height="400" fill="#0b1740"/><text x="200" y="215" text-anchor="middle" font-size="90">❤️</text></svg>`);
 let lbIndex = 0;
